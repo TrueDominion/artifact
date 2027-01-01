@@ -13,6 +13,7 @@ import Faultlines from '@/pages/Faultlines'
 import FieldGuide from '@/pages/FieldGuide'
 import TheStrata from '@/pages/TheStrata'
 import TwoPortraits from '@/pages/TwoPortraits'
+import NotFound from '@/pages/NotFound'
 
 export default function App() {
   return (
@@ -27,7 +28,7 @@ export default function App() {
           <Route path="field-guide" element={<FieldGuide />} />
           <Route path="the-strata" element={<TheStrata />} />
           <Route path="two-portraits" element={<TwoPortraits />} />
-          <Route path="*" element={<Home />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>
