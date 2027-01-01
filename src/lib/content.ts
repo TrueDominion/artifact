@@ -107,6 +107,14 @@ export const ROOMS: Room[] = [
   },
 ]
 
+/** Browser tab title: the room first, so open tabs, bookmarks and history can be told apart. */
+export const pageTitle = (pathname: string) => {
+  const path = pathname.replace(/\/+$/, '')
+  if (!path) return 'artiFACT: A modern museum of ancient arguments'
+  const room = ROOMS.find(r => r.path === path)
+  return `${room ? room.name : 'Not found'} · artiFACT`
+}
+
 // ── Field Guide config ────────────────────────────────────
 
 export interface ReligionConfig {
